@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>حكاياتنا - قصص أطفال بالعامية المصرية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&family=Baloo+Bhaijaan+2:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<section class="screen active" id="scr-home">
+  <div class="appbar">
+    <div class="logo" id="logo-art"></div>
+    <div class="titles">
+      <h1>حكاياتنا</h1>
+      <small>قصص مصريّة للأطفال • من قناة Asem Gad</small>
+    </div>
+  </div>
+  <button class="daycard" id="daycard">
+    <span class="badge">⭐ حكاية النهاردة</span>
+    <h2 id="day-title"></h2>
+    <p id="day-desc"></p>
+  </button>
+  <h2 class="section-title">كل الحكايات</h2>
+  <div id="story-list"></div>
+  <p class="footer-note">نموذج تجريبي (عيّنة) — ٣ حكايات من أفكار فيديوهات القناة</p>
+</section>
+
+<section class="screen" id="scr-reader">
+  <div class="appbar">
+    <button class="backbtn" data-nav="home">→</button>
+    <div class="titles"><h1 id="r-title" class="sm"></h1><small id="r-sub"></small></div>
+  </div>
+  <div class="stage">
+    <div class="art" id="r-art"></div>
+    <div class="reader-text">
+      <span class="pagenum" id="r-pagenum"></span>
+      <p id="r-text"></p>
+    </div>
+    <div class="narrbar">
+      <button class="narrbtn" id="r-narr">اسمع الحكاية</button>
+    </div>
+  </div>
+  <div class="dots" id="r-dots"></div>
+  <div class="pagenav">
+    <button id="r-prev">اللي فات</button>
+    <button class="primary" id="r-next">اللي بعده</button>
+  </div>
+</section>
+
+<section class="screen" id="scr-quiz">
+  <div class="appbar">
+    <button class="backbtn" data-nav="home">→</button>
+    <div class="titles"><h1 class="sm">أسئلة الحكاية</h1><small id="q-sub"></small></div>
+  </div>
+  <div class="quizhead">
+    <div class="bar"><b id="q-bar"></b></div>
+    <small id="q-count"></small>
+  </div>
+  <div class="qcard" id="q-card">
+    <h2 id="q-text"></h2>
+    <div id="q-opts"></div>
+    <div class="feedback" id="q-feed"></div>
+  </div>
+  <div class="result" id="q-result">
+    <div class="stars" id="q-stars"></div>
+    <h2 id="q-result-title"></h2>
+    <p id="q-result-sub"></p>
+    <button class="bigbtn" id="q-again">العب تاني</button>
+    <button class="bigbtn alt" data-nav="home">ارجع للحكايات</button>
+  </div>
+</section>
+
+<script src="art.js"></script>
+<script src="art2.js"></script>
+<script src="data.js"></script>
+<script src="data2.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
